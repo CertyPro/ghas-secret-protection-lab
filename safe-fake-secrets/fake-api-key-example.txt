@@ -1,0 +1,5 @@
+TRAINING DATA - NOT A REAL SECRET. Do not use.
+
+# A clearly fake API key in the Certy training format. Use this with a custom
+# secret scanning pattern that matches GHAS_TRAINING_FAKE_TOKEN_DO_NOT_USE_[0-9]+
+API_KEY=GHAS_TRAINING_FAKE_TOKEN_DO_NOT_USE_1234567890

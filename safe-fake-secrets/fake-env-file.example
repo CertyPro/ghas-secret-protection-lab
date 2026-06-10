@@ -1,0 +1,6 @@
+# TRAINING DATA - NOT REAL SECRETS. Do not use. Rename to .env only in your own
+# private practice copy, never commit a real .env.
+
+APP_ENV=training
+DB_URL=postgres://app:GHAS_TRAINING_FAKE_TOKEN_DO_NOT_USE_2222222222@localhost:5432/app
+SERVICE_TOKEN=GHAS_TRAINING_FAKE_TOKEN_DO_NOT_USE_3333333333
